@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# 네이버 서치어드바이저 (Yeti)
+User-agent: Yeti
+Allow: /
+
+# 구글 (Googlebot)
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://scbiz-ssl.github.io/sossl/sitemap.xml
