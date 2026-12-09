@@ -66,6 +66,7 @@
         "value": "292-81-00248"
       },
       "founder": {"@type": "Person", "name": "한창용"},
+      "sameAs": ["https://sossltech.github.io/"],
       "contactPoint": [{
         "@type": "ContactPoint",
         "contactType": "sales",
@@ -205,6 +206,18 @@ input,textarea,select{font:inherit;color:inherit}
 .btn--dark{background:var(--navy-900);color:#fff;padding:15px 26px;font-size:15px}
 .btn--dark:hover{transform:translateY(-2px);box-shadow:0 18px 36px -20px rgba(8,18,38,.8)}
 .header__cta{padding:11px 20px;font-size:14px;margin-left:14px}
+/* 공식 홈페이지(sossl-corp) 연결 배지 — 공홈의 AX11 배지와 같은 결 */
+.home-badge{display:inline-flex;align-items:center;gap:9px;height:40px;padding:0 14px 0 11px;
+  border-radius:999px;background:rgba(255,255,255,.05);color:#fff;font-size:13px;font-weight:700;
+  letter-spacing:-.01em;white-space:nowrap;box-shadow:inset 0 0 0 1px rgba(168,250,40,.45);
+  transition:background .18s var(--ease),box-shadow .18s var(--ease),transform .18s var(--ease)}
+.home-badge:hover{background:rgba(168,250,40,.14);box-shadow:inset 0 0 0 1px var(--lime),0 10px 24px -16px rgba(168,250,40,.8);transform:translateY(-1px)}
+.home-badge__dot{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 3px rgba(168,250,40,.22)}
+.home-badge__label{display:inline-flex;flex-direction:column;line-height:1.15}
+.home-badge__sub{font-size:9.5px;font-weight:600;letter-spacing:.08em;color:rgba(214,226,242,.6);text-transform:uppercase}
+.home-badge__arrow{font-size:12px;color:var(--lime)}
+.drawer .home-badge{width:100%;height:52px;justify-content:flex-start;font-size:14px;margin-top:-6px}
+.drawer .home-badge .home-badge__arrow{margin-left:auto}
 .burger{display:none;position:relative;width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.14);
   align-items:center;justify-content:center;margin-left:auto;background:rgba(255,255,255,.04)}
 .burger span{position:absolute;left:50%;top:50%;width:18px;height:1.6px;background:#fff;border-radius:2px;
@@ -812,6 +825,7 @@ body.drawer-open .drawer__panel{transform:none}
 }
 @media (max-width:1080px){
   :root{--header-h:70px}
+  .home-badge--header{display:none}
   .nav__link{padding:0 10px;font-size:14px}
   .hero{padding-top:calc(var(--header-h) + 54px);padding-bottom:88px;min-height:0}
   .hero__slide img{object-position:50% 62%}
@@ -964,6 +978,11 @@ body.drawer-open .drawer__panel{transform:none}
       <a class="nav__link" href="#support">지원사업</a>
       <a class="nav__link" href="#company">회사소개</a>
     </nav>
+    <a class="home-badge home-badge--header" href="https://sossltech.github.io/" target="_blank" rel="noopener" aria-label="소슬이앤지 공식 홈페이지로 이동 (새 창)">
+      <span class="home-badge__dot" aria-hidden="true"></span>
+      <span class="home-badge__label"><span class="home-badge__sub">Official Site</span>소슬이앤지 공식홈</span>
+      <span class="home-badge__arrow" aria-hidden="true">↗</span>
+    </a>
     <a class="btn btn--lime header__cta" href="#contact">상담·견적문의</a>
     <button class="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer" id="burger">
       <span></span><span></span><span></span>
@@ -983,6 +1002,11 @@ body.drawer-open .drawer__panel{transform:none}
       <a class="drawer__link" href="#support">지원사업 <span>06</span></a>
       <a class="drawer__link" href="#company">회사소개 <span>07</span></a>
     </nav>
+    <a class="home-badge" href="https://sossltech.github.io/" target="_blank" rel="noopener" aria-label="소슬이앤지 공식 홈페이지로 이동 (새 창)">
+      <span class="home-badge__dot" aria-hidden="true"></span>
+      <span class="home-badge__label"><span class="home-badge__sub">Official Site</span>소슬이앤지 공식홈</span>
+      <span class="home-badge__arrow" aria-hidden="true">↗</span>
+    </a>
     <a class="btn btn--lime btn--lg" href="#contact">상담·견적문의</a>
     <p class="drawer__foot">SOSSL · AX11<br>스마트공장 설비 모니터링 솔루션</p>
   </div>
